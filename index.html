@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KordonDalas — Full-Stack Developer | Websites, Web Apps &amp; Telegram Bots</title>
+<meta name="description" content="Full-stack developer building websites, web apps and Telegram bots that actually get used. Clean code, honest deadlines, zero corporate fluff.">
+<meta name="theme-color" content="#0A0C10">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="KordonDalas — Full-Stack Developer">
+<meta property="og:description" content="Websites, web apps and Telegram bots, built by a developer who actually ships.">
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ HEADER / NAV ============ -->
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a href="#hero" class="logo" aria-label="KordonDalas — home">
+      <span class="logo-mark">KD</span>
+      <span class="logo-text">KordonDalas</span>
+    </a>
+
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <ul class="nav-list">
+        <li><a href="#hero" data-i18n="nav.home">Home</a></li>
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#portfolio" data-i18n="nav.work">Work</a></li>
+        <li><a href="#testimonials" data-i18n="nav.testimonials">Testimonials</a></li>
+      </ul>
+    </nav>
+
+    <a href="#contact" class="btn btn-primary btn-small nav-cta" data-i18n="nav.cta">Let's Talk</a>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-grid-bg" id="hero-grid-bg" aria-hidden="true"></div>
+    <div class="container hero-inner">
+
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Full-Stack Developer &mdash; est. after too many late nights</p>
+        <h1 class="hero-title">
+          <span data-i18n="hero.titleLine1">Software that ships.</span><br>
+          <span class="hero-title-accent" data-i18n="hero.titleLine2">Not just software that demos well.</span>
+        </h1>
+
+        <p class="hero-roles">
+          <span id="hero-roles-typed" class="typed-roles" aria-hidden="true"></span>
+          <span class="sr-only" id="hero-roles-sr">Web Developer, App Developer, Telegram Bot Developer</span>
+          <span class="cursor" aria-hidden="true">&#8203;</span>
+        </p>
+
+        <p class="hero-desc" data-i18n="hero.description">
+          I'm a full-stack developer who ships fast, writes code without landmines in it, and doesn't need three meetings to fix a button. If you want something that just works &mdash; you're in the right place.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary" data-i18n="hero.ctaPrimary">Let's Build Something &rarr;</a>
+          <a href="#portfolio" class="btn btn-outline" data-i18n="hero.ctaSecondary">See the Work</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="terminal" role="img" aria-label="Animated terminal showing developer commands">
+          <div class="terminal-bar">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <span class="terminal-title">alex@novak: ~/portfolio</span>
+          </div>
+          <pre class="terminal-body" id="terminal-body" aria-hidden="true"></pre>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-hint" aria-label="Scroll to About section">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-kicker" data-i18n="about.kicker">About Me</p>
+        <h2 data-i18n="about.heading">The Person Behind the Pull Requests</h2>
+        <p class="section-sub" data-i18n="about.subheading">Not a chatbot. Not a template. An actual person who reads your requirements twice.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p data-i18n="about.p1">I've been writing code long enough to have strong, occasionally unreasonable opinions about tabs vs. spaces (spaces, for the record). I build full-stack &mdash; from the button your visitor clicks to the server quietly doing the heavy lifting behind it.</p>
+          <p data-i18n="about.p2">My process is simple: understand what you actually need (not just what you typed in the brief), build it properly, and test it like it's going to be judged by someone smarter than me &mdash; because eventually, it will be. Usually that's me, six months later, wondering what past-me was thinking.</p>
+          <p data-i18n="about.p3">I don't do "good enough." I do the version where the code is clean enough that another developer opens the repo a year from now and doesn't immediately close the laptop and reconsider their career choices.</p>
+        </div>
+
+        <div class="about-stats" id="about-stats" aria-label="Quick facts"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-kicker" data-i18n="skills.kicker">Skills</p>
+        <h2 data-i18n="skills.heading">Weapons of Choice</h2>
+        <p class="section-sub" data-i18n="skills.subheading">The stack I actually use &mdash; not the one that just looks good on a slide.</p>
+      </div>
+
+      <div class="skills-grid reveal" id="skills-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-kicker" data-i18n="services.kicker">Services</p>
+        <h2 data-i18n="services.heading">What I Actually Build</h2>
+        <p class="section-sub" data-i18n="services.subheading">Three things I'm genuinely good at. No vague "digital solutions" nonsense.</p>
+      </div>
+
+      <div class="services-grid" id="services-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ PORTFOLIO ============ -->
+  <section class="section section-alt" id="portfolio">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-kicker" data-i18n="portfolio.kicker">Portfolio</p>
+        <h2 data-i18n="portfolio.heading">Recent Work (The Kind I'm Proud Of)</h2>
+        <p class="section-sub" data-i18n="portfolio.subheading">A few projects that made it to production &mdash; and stayed there.</p>
+      </div>
+
+      <div class="portfolio-grid" id="portfolio-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-kicker" data-i18n="testimonials.kicker">Testimonials</p>
+        <h2 data-i18n="testimonials.heading">Don't Just Take My Word for It</h2>
+        <p class="section-sub" data-i18n="testimonials.subheading">Real projects, real people, suspiciously few complaints.</p>
+      </div>
+
+      <div class="testimonials-grid" id="testimonials-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-kicker" data-i18n="contact.kicker">Contact</p>
+        <h2 data-i18n="contact.heading">Got a Project? Let's Not Overthink It.</h2>
+        <p class="section-sub" data-i18n="contact.subheading">Tell me what you're building. I'll tell you if it's a good idea &mdash; and build it either way.</p>
+      </div>
+
+      <div class="contact-grid">
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-row">
+            <label for="cf-name" data-i18n="contact.labels.name">Your Name</label>
+            <input type="text" id="cf-name" name="name" placeholder="Not 'Anonymous', ideally" data-i18n-placeholder="contact.placeholders.name" required>
+          </div>
+          <div class="form-row">
+            <label for="cf-contact" data-i18n="contact.labels.contact">Email or Telegram</label>
+            <input type="text" id="cf-contact" name="contact" placeholder="Wherever you'll actually reply" data-i18n-placeholder="contact.placeholders.contact" required>
+          </div>
+          <div class="form-row">
+            <label for="cf-message" data-i18n="contact.labels.message">What are we building?</label>
+            <textarea id="cf-message" name="message" rows="5" placeholder="The more detail, the fewer follow-up questions" data-i18n-placeholder="contact.placeholders.message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" data-i18n="contact.submit">Send It &rarr;</button>
+          <p class="form-note" data-i18n="contact.formNote">No spam, no sales calls, no "circling back." Just a reply from an actual person &mdash; usually within a day.</p>
+        </form>
+
+        <aside class="contact-info reveal">
+          <p class="contact-info-heading" data-i18n="contact.socialHeading">Or find me where the internet actually is</p>
+          <ul class="social-list" id="social-list"></ul>
+          <p class="contact-email">
+            <span data-i18n="contact.emailLabel">Prefer old-fashioned email?</span><br>
+            <a href="mailto:artempavluhin986@gmail.com">artempavluhin986@gmail.com</a>
+          </p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="#hero" class="logo">
+        <span class="logo-mark">KD</span>
+        <span class="logo-text">KordonDalas</span>
+      </a>
+      <p data-i18n="footer.tagline">Full-stack developer. Websites, web apps &amp; Telegram bots that actually get used.</p>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-col-title" data-i18n="footer.navHeading">Navigate</p>
+      <ul>
+        <li><a href="#hero" data-i18n="nav.home">Home</a></li>
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#portfolio" data-i18n="nav.work">Work</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-col-title" data-i18n="footer.connectHeading">Connect</p>
+      <ul id="footer-social-list"></ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p class="footer-copyright">
+        <span id="footer-year"></span> <span data-i18n="footer.copyright">KordonDalas. All rights reserved.</span>
+      </p>
+      <p class="footer-credit" data-i18n="footer.credit">Created by KordonDalas</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/translations.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
